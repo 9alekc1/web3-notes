@@ -1,0 +1,19 @@
+{
+  "name": "web3-notes",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "contracts:build": "cd contracts && forge build",
+    "contracts:test": "cd contracts && forge test",
+    "api:dev": "cd api && npm run dev",
+    "api:build": "cd api && npm run build",
+    "web:dev": "cd web && npm run dev",
+    "web:build": "cd web && npm run build"
+  }
+}
+
+
